@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/actioneditar"
+        android:title="EDITAR" />
+    <item
+        android:id="@+id/actioncompartir"
+        android:title="COMPARTIR" />
+    <item
+    android:id="@+id/actionduplicar"
+    android:title="DUPLICAR" />
+    <item
+        android:id="@+id/actioneliminar"
+        android:title="ELIMINAR" />
+</menu>

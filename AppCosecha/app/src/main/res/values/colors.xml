@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="black_gris">#3C3C3C</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="fondo">#F2F2F5</color>
+    <color name="azul">#01008a</color>
+    <color name="Red">#CA1204</color>
+
+
+    <color name="ingleby_base">#bcc3ba</color>
+    <color name="ingleby_verde_oscuro">#003973</color>
+    <color name="ingleby_verde_claro">#F9AC31</color>
+    <color name="ingleby_amarillo">#7e9765</color>
+    <color name="ingleby_acero">#5a8386</color>
+    <color name="ingleby_marron">#544032</color>
+    <color name="ingleby_palo_rosa">#c4afa0</color>
+    <color name="ingleby_crema">#f6f7ec</color>
+
+</resources>

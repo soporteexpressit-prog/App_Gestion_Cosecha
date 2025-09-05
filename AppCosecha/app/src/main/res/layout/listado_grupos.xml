@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/container"
+    android:layout_margin="8dp"
+    android:background="@color/ingleby_crema"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/ingleby_crema"
+        android:padding="3dp">
+
+        <TextView
+            android:id="@+id/txtgrupo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="2dp"
+            android:text="GRUPO 1"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:textColor="@color/ingleby_marron"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/lbl1"
+                        style="@style/TextSecundLista"
+                        android:text="Lote : " />
+
+                    <TextView
+                        android:id="@+id/txtcodlote"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/black_gris"
+                        android:textSize="16sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/lbl01"
+                        style="@style/TextSecundLista"
+                        android:text="Variedad : " />
+
+                    <TextView
+                        android:id="@+id/txtcodvariedad"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/black_gris"
+                        android:textSize="16sp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/lbl12"
+                        style="@style/TextSecundLista"
+                        android:text="N° Personas : " />
+
+                    <TextView
+                        android:id="@+id/txtnumpersonas"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/black_gris"
+                        android:textSize="16sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/lbl2"
+                        style="@style/TextSecundLista"
+                        android:text="Fecha : " />
+
+                    <TextView
+                        android:id="@+id/txtfecha"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/black_gris"
+                        android:textSize="14sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/lbl6"
+                        style="@style/TextSecundLista"
+                        android:text="Estado : " />
+
+                    <TextView
+                        android:id="@+id/txtestado"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ems="10"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/black_gris"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+
+                <ImageButton
+                    android:id="@+id/btnopcion"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/ingleby_crema"
+                    android:src="@drawable/ico_menu_sething"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

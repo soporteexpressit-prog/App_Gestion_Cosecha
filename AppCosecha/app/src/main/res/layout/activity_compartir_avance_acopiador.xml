@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CompartirAvanceAcopiadorActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="10sp"
+                android:orientation="vertical">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="@color/ingleby_marron"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    app:cardCornerRadius="30dp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="10dp"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/lbljarras"
+                            android:layout_width="180dp"
+                            android:layout_height="wrap_content"
+
+                            android:text="TOTAL JARRAS : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/white"
+                            android:textSize="19sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/lbljabas"
+                            android:layout_width="180dp"
+                            android:layout_height="wrap_content"
+                            android:text="TOTAL JABAS : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/white"
+                            android:textSize="19sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="180dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        >
+
+                        <TextView
+                            android:id="@+id/lblviaje"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="N° VIAJE : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/ingleby_marron"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_border"
+                            android:orientation="horizontal">
+
+                            <EditText
+                                android:id="@+id/txtnumviaje"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ems="10"
+                                android:inputType="numberSigned"
+                                android:text=""
+                                android:textSize="15sp" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/lblcholocal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="CHOLOCAL : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/ingleby_marron"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:layout_height="40dp"
+                            android:layout_marginRight="3dp"
+                            android:background="@drawable/spinner_border"
+                            android:orientation="horizontal">
+
+                            <Spinner
+                                android:id="@+id/cbxcholocal"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:spinnerMode="dropdown"
+                                android:textColor="@color/ingleby_verde_oscuro"
+                                android:textSize="14sp"
+                                android:padding="8dp" />
+
+                            <ImageView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentRight="true"
+                                android:layout_centerVertical="true"
+                                android:layout_gravity="center"
+                                android:src="@mipmap/drop"
+                                android:visibility="gone" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="180dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/lblconductor"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="CONDUCTOR : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/ingleby_marron"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_border"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/txtconductor"
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:layout_marginLeft="5dp"
+                                android:background="@android:color/transparent"
+                                android:ems="10"
+                                android:fontFamily="sans-serif-medium"
+                                android:gravity="center"
+                                android:inputType="numberSigned"
+                                android:padding="5dp"
+                                android:spinnerMode="dropdown"
+                                android:text=""
+                                android:textSize="16sp" />
+
+                            <ImageView
+                                android:id="@+id/btnscannear_conductor"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentRight="true"
+                                android:layout_gravity="center"
+                                android:contentDescription="TODO"
+                                android:padding="5dp"
+                                app:srcCompat="@drawable/ic_iconfinder_barcode" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/lblplaca"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="PLACA : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/ingleby_marron"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_border"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/txtplaca"
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:layout_marginLeft="5dp"
+                                android:background="@android:color/transparent"
+                                android:ems="10"
+                                android:fontFamily="sans-serif-medium"
+                                android:gravity="center"
+                                android:inputType="numberSigned"
+                                android:padding="5dp"
+                                android:spinnerMode="dropdown"
+                                android:text=""
+                                android:textSize="16sp" />
+
+                            <ImageView
+                                android:id="@+id/btnscannear_placa"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentRight="true"
+                                android:layout_gravity="center"
+                                android:contentDescription="TODO"
+                                android:padding="5dp"
+                                app:srcCompat="@drawable/ic_iconfinder_barcode" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="180dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        >
+
+                        <TextView
+                            android:id="@+id/lblobservacion"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="OBSERVACIÓN : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/ingleby_marron"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_border"
+                            android:orientation="horizontal">
+
+                            <EditText
+                                android:id="@+id/txtobservacion"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ems="10"
+                                android:inputType="textMultiLine"
+                                android:text=""
+                                android:textSize="15sp" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/lblcliente"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="CLIENTE : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/ingleby_marron"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_border"
+                            android:orientation="horizontal">
+
+                            <EditText
+                                android:id="@+id/txtcliente"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ems="10"
+                                android:hint="Ingrese un Cliente"
+                                android:inputType="textMultiLine"
+                                android:text=""
+                                android:textSize="16sp" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="180dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/lbllote"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="MÓDULO-TURNO-LOTE : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/ingleby_marron"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:layout_height="40dp"
+                            android:layout_marginRight="3dp"
+                            android:background="@drawable/spinner_border"
+                            android:orientation="horizontal">
+
+                            <Spinner
+                                android:id="@+id/cbxlotes"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:spinnerMode="dropdown"
+                                android:textColor="@color/ingleby_verde_oscuro"
+                                android:textSize="14sp"
+                                android:padding="8dp" />
+
+                            <ImageView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentRight="true"
+                                android:layout_centerVertical="true"
+                                android:layout_gravity="center"
+                                android:src="@mipmap/drop"
+                                android:visibility="gone" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/lblcantidad"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="CANTIDAD : "
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/ingleby_marron"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_border"
+                            android:orientation="horizontal">
+
+                            <EditText
+                                android:id="@+id/txtcantjarras"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:ems="10"
+                                android:hint=""
+                                android:inputType="numberSigned"
+                                android:text=""
+                                android:textAlignment="center"
+                                android:textSize="15sp" />
+
+                            <ImageView
+                                android:id="@+id/btnagregar"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentRight="true"
+                                android:layout_gravity="center"
+                                android:contentDescription="TODO"
+                                android:padding="4dp"
+                                android:background="@color/ingleby_verde_oscuro"
+                                app:srcCompat="@drawable/ic_baseline_add" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp" />
+                <LinearLayout
+                    android:id="@+id/cardLayout3"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:background="@color/white"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/ingleby_verde_oscuro"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/lbl4"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/ingleby_verde_oscuro"
+                            android:text="LISTA DE MÓDULO-TURNO-LOTE"
+                            android:textAlignment="center"
+                            android:textColor="@color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="10dp" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/contenedor_dnis"
+                        android:layout_width="match_parent"
+                        android:layout_height="230dp"
+                        android:scrollbars="vertical" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/lblcant_jarras"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Total Jarras : "
+                    android:textAlignment="viewStart"
+                    android:textColor="@color/ingleby_marron"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnguardar"
+                        style="?android:attr/buttonBarButtonStyle"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:backgroundTint="@color/ingleby_verde_claro"
+                        android:text="CONFIRMAR "
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btncancelar"
+                        style="?android:attr/buttonBarButtonStyle"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:layout_marginStart="30dp"
+                        android:backgroundTint="@color/red_btn_bg_pressed_color"
+                        android:text="CANCELAR"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <ProgressBar
+        android:id="@+id/progresbar"
+        style="@android:style/Widget.Material.Light.ProgressBar.Large.Inverse"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone" />
+
+
+</RelativeLayout>

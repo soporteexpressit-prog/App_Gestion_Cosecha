@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Cosecha</string>
+
+    <string name="allow_manual_input" translatable="false">Permitir código de entrada manualmente</string>
+    <string name="scan_barcode_button" translatable="false">Escanear código de barras</string>
+    <string name="error_scanner_cancelled" translatable="false">Se cancela el escáner de código.</string>
+    <string name="error_camera_permission_not_granted" translatable="false">No se concede permiso de cámara.</string>
+    <string name="error_app_name_unavailable" translatable="false">El nombre de la aplicación no está establecido.</string>
+    <string name="error_default_message" translatable="false">Error al escanear el código: %1$s</string>
+
+
+</resources>

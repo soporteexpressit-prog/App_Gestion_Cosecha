@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.Wifi" />
+
+    <uses-feature android:name="android.hardware.camera" />
+
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission
+        android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.FLASHLIGHT" />
+    <uses-permission
+        android:name="com.google.android.gms.permission.AD_ID"
+        tools:node="remove" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCosecha"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".CompartirQrTransportistaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CompartirAvanceAcopiadorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReporteSincronizacionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CompartirAvanceCosechadorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ControlRendimientoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityAvanceAcopiador"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityAvanceJabero"
+            android:exported="false" />
+        <activity
+            android:name=".VisorQRActivity"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.google.mlkit.vision.DEPENDENCIES"
+            android:value="barcode_ui" />
+
+        <service
+            android:name=".Servicios.ServReproductor"
+            android:enabled="true" />
+        <service
+            android:name=".Servicios.ServReproductorError"
+            android:enabled="true" />
+
+        <activity android:name=".ActivityEscanear" />
+        <activity
+            android:name=".RegAvanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Reg_Palet_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".RegGruposActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityGrupos"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityAvance"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPalets"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityMenu"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityTransportista"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityLogin"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/ingleby_amarillo" /> <!-- Reemplaza "your_color" con el color deseado -->
+</shape>

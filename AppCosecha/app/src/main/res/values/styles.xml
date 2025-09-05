@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TextListaAvance" parent="TextAppearance.AppCompat">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">viewEnd</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ingleby_verde_oscuro</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextSecundLista" parent="TextAppearance.AppCompat">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">viewEnd</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ingleby_verde_oscuro</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextSecundLista2" parent="TextAppearance.AppCompat">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">viewEnd</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ingleby_verde_oscuro</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextSecundLista3" parent="TextAppearance.AppCompat">
+        <item name="android:layout_width">110dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">viewEnd</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ingleby_verde_oscuro</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="TextSecundLista4" parent="TextAppearance.AppCompat">
+        <item name="android:layout_width">180dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ingleby_verde_oscuro</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextSecundLista5" parent="TextAppearance.AppCompat">
+        <item name="android:layout_width">180dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">textEnd</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ingleby_verde_oscuro</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextSecundLista6" parent="TextAppearance.AppCompat">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ingleby_verde_oscuro</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

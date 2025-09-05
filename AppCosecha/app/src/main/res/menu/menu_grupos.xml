@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MainActivity">
+
+    <item
+        android:id="@+id/addqr"
+        android:icon="@drawable/ico_scanner_blanco"
+        android:orderInCategory="1"
+        android:title="Scanear QR"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/add"
+        android:icon="@drawable/ico_nuevo"
+        android:orderInCategory="1"
+        android:title="Nuevo"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/search"
+        android:icon="@drawable/ico_buscar"
+        android:orderInCategory="1"
+        android:title="Filtrar"
+        app:showAsAction="ifRoom"/>
+
+</menu>
